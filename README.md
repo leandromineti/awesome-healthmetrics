@@ -101,6 +101,7 @@ A curated list of awesome resources at the intersection of healthcare and AI.
 - [healthcareai: R tools for healthcare machine learning](https://github.com/HealthCatalyst/healthcareai-r)
 - [Image Segmentation with Pytorch](https://github.com/LeeJunHyun/Image_Segmentation)
 - [medpy: medical image processing in Python](https://github.com/loli/medpy)
+- [Bloodboy](https://github.com/mizoloff/bloodboy) - Privacy-first browser-based blood test tracker with local storage and visualization. No account required.
 
 ### Competitions
 

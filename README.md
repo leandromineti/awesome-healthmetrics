@@ -93,6 +93,7 @@ A curated list of awesome resources at the intersection of healthcare and AI.
 
 - [Awesome Bio Datasets](awesome-bio-datasets)
 - [CheXpert: A Large Chest X-Ray Dataset And Competition](https://stanfordmlgroup.github.io/competitions/chexpert/)
+- [Longevity World Cup](https://longevityworldcup.com/api/data/athletes) - Public biological-age competition dataset with participant-submitted biomarker records, athlete profiles, proof links, placements, and crowd-age fields.
 - [Medical Image Net](http://langlotzlab.stanford.edu/projects/medical-image-net/)
 
 ### Packages

@@ -94,6 +94,7 @@ A curated list of awesome resources at the intersection of healthcare and AI.
 - [Awesome Bio Datasets](awesome-bio-datasets)
 - [CheXpert: A Large Chest X-Ray Dataset And Competition](https://stanfordmlgroup.github.io/competitions/chexpert/)
 - [Medical Image Net](http://langlotzlab.stanford.edu/projects/medical-image-net/)
+- [Code Sentinel Data](https://huggingface.co/codesentineldata) - Synthetic clinical datasets in OMOP CDM with paired observed/ground-truth tables
 
 ### Packages
 
